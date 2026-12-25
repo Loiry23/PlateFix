@@ -1,0 +1,15 @@
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.exe
+*.dll
+*.asi
+*.log
+*.seed
+*.zip
+*.sav
+keys.json
+release/
+build/
